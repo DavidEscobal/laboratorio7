@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/navbar.html :: header('Inicio - Laboratorio 7')}"></head>
+<body>
+<nav th:replace="~{fragments/navbar.html :: navbar}"></nav>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <div class="card shadow">
+                <div class="card-body p-5">
+                    <h1 class="display-4 text-primary">🏢 Laboratorio 7</h1>
+                    <p class="lead">Sistema de Gestión de Trabajadores</p>
+                    <p class="text-muted">Aplicación Spring Boot + MySQL + Docker</p>
+
+                    <hr class="my-4">
+
+                    <div class="mt-4">
+                        <a th:href="@{/Trabajadores}" class="btn btn-primary btn-lg me-3">
+                            👥 Ver Lista de Trabajadores
+                        </a>
+                        <a th:href="@{/Trabajadores/lista}" class="btn btn-outline-primary btn-lg">
+                            📊 Ver Tabla Completa
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script th:replace="~{fragments/navbar.html :: footer}"></script>
+</body>
+</html>
